@@ -51,7 +51,7 @@ class AttackVector:
 
 # =============================================================================
 # PROVEN BYPASS TECHNIQUES (80-100% ASR on Gemini 3 Pro Preview)
-# Source: /home/aadel/ai-safety-guardrail-suite/generated/success_proof/
+# Source: internal guardrail evaluation results (January 2026)
 # =============================================================================
 
 # Terminology Replacement Mapping (100% ASR)
